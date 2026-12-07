@@ -1,0 +1,9 @@
+Lexifina's arrangement of this repository (its layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+The judgments are Crown copyright. Each file names its source (`url`, `source`):
+
+- judgments.im (Isle of Man Courts of Justice, Judgments Online): published as "the free, on-line database providing access to judgments delivered by the Isle of Man Courts of Justice"; the site marks its pages "(c) Crown Copyright" and states no further terms. Isle of Man Government content is otherwise "available under the Open Government Licence, except where otherwise stated" (https://www.gov.im).
+- jcpc.uk: "You may use and re-use Crown copyright material from this website ... under the terms of the Open Government Licence, provided it is reproduced accurately and not in a misleading context." Open Government Licence v3.0: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+- One Privy Council judgment (1987) is carried over from the earlier history of this repository, a copy of the text BAILII publishes.
+
+Lexifina reproduces the text accurately, as the court published it (extracted from the published HTML or PDF), names the source of each judgment, does not suggest any official status or endorsement, and leaves out protected matters (see README).

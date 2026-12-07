@@ -1,0 +1,1 @@
+Built by Lexifina's imcaselaw scripts: fetch.py reads Judgments Online (judgments.im) category pages for every judgment ID, then each judgment page (metadata table, HTML text or the judgment PDF's text layer); build.py adds Privy Council appeals from jcpc.uk, writes one file and one commit per judgment in judgment-date order and leaves out protected cases.
