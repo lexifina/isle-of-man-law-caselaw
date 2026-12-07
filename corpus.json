@@ -1,0 +1,11 @@
+{
+  "path": "isle-of-man/national/caselaw",
+  "name": "Isle of Man: case law",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "corpus": "im/caselaw",
+  "coverage": "2,547 judgments of the Isle of Man courts and tribunals (Judgments Online, judgments.im) and Privy Council appeals from the Island, one file and one commit each, dated the judgment day",
+  "record_note": "Court decisions, not laws. The terms the judgments are reused under are in LICENSE."
+}
